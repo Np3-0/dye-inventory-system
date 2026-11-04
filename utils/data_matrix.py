@@ -4,7 +4,6 @@ from .get_data import get_dye_data
 
 OUT_DIR = Path(__file__).resolve().parent.parent / "datamatrix"
 
-# creates a data matrix from a link, saves to file to be printed
 def gen_matrix(data: str, filename):
     dm = DataMatrix(data)
     with open(filename, "w", encoding="utf-8") as f:

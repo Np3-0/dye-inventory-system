@@ -1,3 +1,5 @@
 primary_bg = "#0b1220"
 secondary_bg = "#111a2e"
 primary_accent = "#6052d4"
+table_true = "#07821b"
+table_false = "#820c0c"

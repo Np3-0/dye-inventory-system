@@ -106,6 +106,7 @@ class ResultPopup(QDialog):
                 margin-top: 25px;
             }}
         """)
+        
     def fmt(self, value, date=False):
         if value is None or value == "":
             return "N/A"

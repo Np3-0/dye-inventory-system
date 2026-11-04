@@ -145,3 +145,6 @@ class DataCarousel(QWidget):
         for i in range(self.carousel_stack.count()):
             widget = self.carousel_stack.widget(i)
             widget.set_highlight(row if i == page else None)
+            
+    def set_status(self, page, row, ok):
+        self.carousel_stack.widget(page).model.set_status(row, ok)
